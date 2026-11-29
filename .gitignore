@@ -1,0 +1,25 @@
+# Quartus build products
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+quartus/*.qws
+quartus/*.bak
+quartus/*_assignment_defaults.qdf
+quartus/*.rpt
+quartus/*.summary
+quartus/*.smsg
+*.bak
+*.sof
+*.pof
+
+# Simulation
+sim.out
+*.vcd
+work/
+transcript
+vsim.wlf
+
+# Python / editor / OS
+__pycache__/
+.DS_Store
